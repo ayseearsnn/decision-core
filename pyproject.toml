@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autonomous-decision-core"
+version = "0.1.0"
+description = "Installable drift detection, Monte Carlo lookahead, and constrained intervention runtime"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+decision-core = "runtime_service:main"
+decision-core-api = "api_server:main"
+
+[tool.setuptools]
+py-modules = [
+    "topology_and_costs",
+    "decision_engine",
+    "benchmark_report",
+    "stress_and_export",
+    "runtime_service",
+    "api_server",
+    "market_data",
+    "dashboard",
+    "client_config_template",
+    "client_config_loader",
+]
