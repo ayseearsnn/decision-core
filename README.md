@@ -125,9 +125,10 @@ unless the token is configured.
 
 The repository includes a manual `Live demo` workflow. Open the repository on
 GitHub, choose **Actions**, select **Live demo**, and run the workflow on
-`main`. The workflow starts the API and a temporary Cloudflare Quick Tunnel,
-prints the public URL and access token in the run summary, and keeps the demo
-running for up to about five hours.
+`main`, or [open the Live demo workflow directly](https://github.com/ayseearsnn/decision-core/actions/workflows/live-demo.yml)
+to start it. The workflow starts the API and a temporary Cloudflare Quick
+Tunnel, prints the public URL and access token in the run summary, and keeps
+the demo running for up to about five hours.
 
 Quick Tunnel URLs and action logs are temporary. Treat the generated demo token
 as a public demo credential and do not use real application data or credentials.
