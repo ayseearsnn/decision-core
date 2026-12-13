@@ -121,6 +121,17 @@ when protection is enabled; the token is kept in tab session storage and sent
 only in an `Authorization: Bearer` header. Public-interface binds are refused
 unless the token is configured.
 
+### Public demo with GitHub Actions
+
+The repository includes a manual `Live demo` workflow. Open the repository on
+GitHub, choose **Actions**, select **Live demo**, and run the workflow on
+`main`. The workflow starts the API and a temporary Cloudflare Quick Tunnel,
+prints the public URL and access token in the run summary, and keeps the demo
+running for up to about five hours.
+
+Quick Tunnel URLs and action logs are temporary. Treat the generated demo token
+as a public demo credential and do not use real application data or credentials.
+
 ### Temporary public demo (Quick Tunnel)
 
 For a temporary public URL without a Cloudflare account or custom domain,
